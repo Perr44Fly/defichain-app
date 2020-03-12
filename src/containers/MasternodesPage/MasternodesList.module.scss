@@ -9,7 +9,7 @@
   overflow: hidden;
 }
 
-[class^="table-responsive-"] {
+.tableResponsive {
   height: calc(100vh - 186px);
   min-height: 400px;
   overflow: auto;
